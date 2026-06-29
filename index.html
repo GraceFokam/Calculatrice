@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8"/>
+    <meta http-equiv="x-UA-Compatibble" content="if=edge"/>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+    <title>Calculatrice</title>
+    <link rel="https"//fonts.googleapis.com/css2?family=Space+Grotesk:wght@300;400;600&family=Inter:wght@400;500;600&display=swap" rel="stylesheet"/>
+    <link rel="stylesheet" href="style.css"/>
+    <script src="script.js" defer></script>
+</head>
+<body>
+   <div class="calculator">
+    <div class="display">
+        <div class="expression" id="expression"></div>
+        <div class="result" id="result">0</div>
+    </div> 
+    
+    <div class="grid">
+        <button class="btn-fn" onclick="clearAll()">AC</button>
+        <button class="btn-num" onclick="toggleSign()">+/-</button>
+        <button class="btn-fn" onclick="percent()">%</button>
+        <button class="btn-op" onclick="setOp('/')">/</button>
+
+        <button class="btn-num" onclick="input('7')">7</button>
+        <button class="btn-num" onclick="input('8')">8</button>
+        <button class="btn-num" onclick="input('9')">9</button>
+        <button class="btn-op" onclick="setOp('*')">*</button>
+
+        <button class="btn-num" onclick="input('4')">4</button>
+        <button class="btn-num" onclick="input('5')">5</button>
+        <button class="btn-num" onclick="input('6')">6</button>
+        <button class="btn-op" onclick="setOp('-')">-</button>
+
+        <button class="btn-num" onclick="input('1')">1</button>
+        <button class="btn-num" onclick="input('2')">2</button>
+        <button class="btn-num" onclick="input('3')">3</button>
+        <button class="btn-op" onclick="setOp('+')">+</button>
+
+        <button class="btn-num  btn-zero" onclick="input('0')">0</button>
+        <button class="btn-num  btn-dot" onclick="inputDot()">.</button>
+        <button class="btn-eq" onclick="calculate()">=</button>
+    </div>
+   </div> 
+</body>
+</html>
